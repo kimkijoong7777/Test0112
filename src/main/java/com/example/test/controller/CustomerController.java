@@ -24,4 +24,6 @@ public class CustomerController {
     public ResponseEntity<Void> check(){
         return ResponseEntity.ok().build();
     }
+
+    // 현재 시각 2026년 1월 12일 1시 43분
 }
